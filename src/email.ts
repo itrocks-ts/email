@@ -7,7 +7,7 @@ export class Email
 	attachments:     Attachment[] = []
 	blindCopyTo:     Participant[] = []
 	copyTo:          Participant[] = []
-	date:            Date
+	date:            Date = new Date()
 	from!:           Participant
 	headers:         Record<string, string> = {}
 	html:            string = ''

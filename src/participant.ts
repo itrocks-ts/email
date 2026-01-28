@@ -1,10 +1,10 @@
-import { Email } from '@itrocks/email-address'
+import { EmailAddress } from '@itrocks/email-address'
 
 export class Participant
 {
 
 	constructor(
-		@Email()
+		@EmailAddress()
 		email: string,
 		name = ''
 	) {}
