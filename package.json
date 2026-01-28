@@ -1,0 +1,44 @@
+{
+	"author": {
+		"name": "Baptiste Pillot",
+		"email": "baptiste@pillot.fr"
+	},
+	"dependencies": {
+	},
+	"description": "Unified email domain model for sent and received messages, independent from transport protocols",
+	"devDependencies": {
+		"typescript": "~5.9"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"exports": "./cjs/email.js",
+	"homepage": "https://it.rocks",
+	"files": [
+		"LICENSE",
+		"README.md",
+		"cjs/*",
+		"!*.map"
+	],
+	"keywords": [
+		"backend",
+		"domain",
+		"domain-model",
+		"email",
+		"it.rocks",
+		"message",
+		"mime",
+		"model"
+	],
+	"license": "ISC",
+	"name": "@itrocks/email",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/itrocks-ts/email.git"
+	},
+	"scripts": {
+		"build": "tsc"
+	},
+	"types": "./cjs/email.d.ts",
+	"version": "0.0.1"
+}

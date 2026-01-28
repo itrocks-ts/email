@@ -1,0 +1,4 @@
+routes:
+  /email: '@itrocks/email:Email'
+  /email/attachment: '@itrocks/email:Attachment'
+  /email/participant: '@itrocks/email:Participant'
