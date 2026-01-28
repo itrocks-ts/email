@@ -5,7 +5,7 @@
 	},
 	"dependencies": {
 	},
-	"description": "Unified email domain model for sent and received messages, independent from transport protocols",
+	"description": "Unified email domain model for sent and received messages, independent of transport protocols",
 	"devDependencies": {
 		"typescript": "~5.9"
 	},
@@ -40,5 +40,5 @@
 		"build": "tsc"
 	},
 	"types": "./cjs/email.d.ts",
-	"version": "0.0.1"
+	"version": "0.0.2"
 }
