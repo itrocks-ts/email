@@ -4,13 +4,14 @@
 		"email": "baptiste@pillot.fr"
 	},
 	"dependencies": {
+		"@itrocks/email-address": "latest"
 	},
 	"description": "Unified email domain model for sent and received messages, independent of transport protocols",
 	"devDependencies": {
-		"typescript": "~5.9"
+		"typescript": "^7.0"
 	},
 	"engines": {
-		"node": ">=18"
+		"node": ">=24"
 	},
 	"exports": "./cjs/email.js",
 	"homepage": "https://it.rocks",
@@ -40,5 +41,5 @@
 		"build": "tsc"
 	},
 	"types": "./cjs/email.d.ts",
-	"version": "0.0.3"
+	"version": "0.0.4"
 }
